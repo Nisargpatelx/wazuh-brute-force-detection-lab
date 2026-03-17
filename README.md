@@ -89,7 +89,7 @@ data.win.system.eventID: 4625
 ## 📊 Results & Visualization
 
 ### 🔹 Wazuh Dashboard View
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/wazuh-brute-force-dashboard.png)
 
 ---
 
