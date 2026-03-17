@@ -48,9 +48,85 @@ On Windows:
 
 ---
 
+
+### Search Query:
 ## 🔍 Detection in Wazuh
+
+Navigate to:
+
+
+Security Events → Events
+
 
 ### Search Query:
 
-```bash
+
 data.win.system.eventID: 4625
+
+
+---
+
+## 🔎 Event Analysis
+
+- **Event ID:** 4625  
+- **Event Type:** Failed Logon  
+- **Description:** Logon failure - Unknown user or bad password  
+- **Log Source:** Windows Security Event Log  
+- **Severity Level:** Medium (Level 5 in Wazuh)
+
+---
+
+## 🧠 MITRE ATT&CK Mapping
+
+| Technique | Description |
+|----------|-------------|
+| T1110    | Brute Force |
+| T1078    | Valid Accounts |
+| T1531    | Account Access Removal |
+
+---
+
+## 📊 Results & Visualization
+
+### 🔹 Wazuh Dashboard View
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+### 🔹 Security Event Logs (Filtered 4625)
+![Events](screenshots/events.png)
+
+---
+
+### 🔹 Event Details (Expanded View)
+![Details](screenshots/event-details.png)
+
+---
+
+## 📈 Key Observations
+
+- Multiple failed login attempts detected within short time interval  
+- Consistent pattern of authentication failures  
+- Events grouped under `authentication_failed` rule group  
+- Visual spike observed in dashboard timeline  
+- Logs mapped to MITRE ATT&CK techniques  
+
+---
+
+## 🧠 Skills Demonstrated
+
+- SIEM deployment and configuration  
+- Endpoint monitoring using Wazuh agent  
+- Windows event log analysis  
+- Threat detection and investigation  
+- Brute-force attack simulation  
+- Security event correlation  
+- MITRE ATT&CK mapping  
+
+---
+
+## 💥 Conclusion
+
+This lab demonstrates how a Security Information and Event Management (SIEM) system like **Wazuh** can effectively detect and analyze brute-force attacks using Windows security logs. It replicates real-world SOC workflows including log monitoring, alert analysis, and threat identification.
+
+---
