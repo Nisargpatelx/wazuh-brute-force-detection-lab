@@ -91,15 +91,8 @@ data.win.system.eventID: 4625
 ### 🔹 Wazuh Dashboard View
 ![Dashboard](screenshots/wazuh-brute-force-dashboard.png)
 
----
 
-### 🔹 Security Event Logs (Filtered 4625)
-![Events](screenshots/events.png)
 
----
-
-### 🔹 Event Details (Expanded View)
-![Details](screenshots/event-details.png)
 
 ---
 
